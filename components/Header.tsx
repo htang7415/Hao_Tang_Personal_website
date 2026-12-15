@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { NavLink } from 'react-router-dom';
 import { FlaskConical, Heart, Home, Library, Menu, Moon, Package, PenTool, Sun, X } from './icons';
 import { useTheme } from './ThemeContext';
@@ -7,7 +7,15 @@ import { profile } from '../data/profile';
 const Header: React.FC = () => {
   const { theme, toggleTheme } = useTheme();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const menuButton = useRef<HTMLButtonElement>(null);
   const [isScrolled, setIsScrolled] = useState(false);
+
+  useEffect(() => {
+    if (!isMenuOpen) return;
+    const close = (e: KeyboardEvent) => { if (e.key === 'Escape') { setIsMenuOpen(false); menuButton.current?.focus(); } };
+    document.addEventListener('keydown', close);
+    return () => document.removeEventListener('keydown', close);
+  }, [isMenuOpen]);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -78,6 +86,7 @@ const Header: React.FC = () => {
           </button>
 
           <button
+            ref={menuButton}
             className="md:hidden p-2 text-slate-900 dark:text-slate-100"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             aria-label={isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
@@ -89,7 +98,7 @@ const Header: React.FC = () => {
       </div>
 
       {/* Mobile Nav Menu */}
-      <div className={`md:hidden absolute top-full left-0 w-full bg-white/95 dark:bg-slate-950/95 backdrop-blur-xl border-b border-slate-200 dark:border-slate-800 shadow-xl transition-all duration-300 origin-top ${isMenuOpen ? 'opacity-100 scale-y-100' : 'opacity-0 scale-y-0 h-0 overflow-hidden'}`}>
+      <div className={`md:hidden absolute top-full left-0 w-full bg-white/95 dark:bg-slate-950/95 backdrop-blur-xl border-b border-slate-200 dark:border-slate-800 shadow-xl transition-all duration-300 origin-top ${isMenuOpen ? 'opacity-100 scale-y-100' : 'opacity-0 scale-y-0 h-0 overflow-hidden invisible'}`} inert={!isMenuOpen}>
         <div className="px-4 py-6 space-y-2">
           {navLinks.map((link) => {
               const Icon = link.icon;
