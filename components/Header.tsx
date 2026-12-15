@@ -89,7 +89,7 @@ const Header: React.FC = () => {
       </div>
 
       {/* Mobile Nav Menu */}
-      <div className={`md:hidden absolute top-full left-0 w-full bg-white/95 dark:bg-slate-950/95 backdrop-blur-xl border-b border-slate-200 dark:border-slate-800 shadow-xl transition-all duration-300 origin-top ${isMenuOpen ? 'opacity-100 scale-y-100' : 'opacity-0 scale-y-0 h-0 overflow-hidden'}`}>
+      <div className={`md:hidden absolute top-full left-0 w-full bg-white/95 dark:bg-slate-950/95 backdrop-blur-xl border-b border-slate-200 dark:border-slate-800 shadow-xl transition-all duration-300 origin-top ${isMenuOpen ? 'opacity-100 scale-y-100' : 'opacity-0 scale-y-0 h-0 overflow-hidden invisible'}`} aria-hidden={!isMenuOpen}>
         <div className="px-4 py-6 space-y-2">
           {navLinks.map((link) => {
               const Icon = link.icon;

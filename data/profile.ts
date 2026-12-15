@@ -2,7 +2,7 @@ import { Profile } from '../types';
 
 export const profile: Profile = {
   name: "Hao Tang",
-  tagline: "LLM agents, serving infrastructure, and ML systems",
+  tagline: "AI infrastructure, intelligent applications, and ML systems",
   email: "hao.max.tang@gmail.com",
   // To replace the image:
   // 1. Add your image file to your project's public folder (e.g., 'me.jpg')
@@ -15,7 +15,8 @@ export const profile: Profile = {
   },
   about: {
     paragraphs: [
-      "I am a software and AI engineer with an M.S. in Computer Sciences from UW–Madison (August 2026). My work spans native iOS apps, a local-first Chrome extension with bounded AI, open-source inference routing, and research on LLM serving and generative models."
+      "I am a software engineer specializing in AI infrastructure, intelligent applications and ML systems. I hold an M.S. in Computer Sciences from UW–Madison (August 2026).",
+      "I contribute upstream to vLLM and llm-d on scheduling, KV-cache, routing and autoscaling, ship products that keep AI inside hard limits on cost and trust, and have trained and evaluated generative models for research."
     ]
   }
 };
