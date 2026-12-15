@@ -25,7 +25,7 @@ const products: Entry[] = [
     title: 'MeshJob',
     meta: 'Pre-release · Dec. 2026 - Present',
     to: '/products#meshjob',
-    summary: 'A Chrome extension that reads public employer job boards, scores roles, autofills applications, and tracks them. Data stays in the browser; AI calls to Anthropic are opt-in.',
+    summary: 'A Chrome extension that reads public employer job boards, scores roles, autofills applications, and tracks them. Application data is stored locally in the browser; selected inputs go to Anthropic only when AI features are enabled.',
     result: 'Kept estimated Claude spend within user-set limits and cut a 100-posting Workday board save over 8,400 synthetic jobs from 15.9 s to 0.17 s.',
   },
   {
@@ -39,7 +39,7 @@ const products: Entry[] = [
     title: 'MeshBill',
     meta: 'In development · Dec. 2026 - Present',
     to: '/products#meshbill',
-    summary: 'An iOS app that tracks subscriptions and ranks the cards you hold by what they earn this month, with no backend.',
+    summary: 'An iOS app that tracks subscriptions and ranks the cards you hold by what they earn this month, with no backend of its own.',
     result: 'Ships rewards updates as Ed25519-signed bundles the app verifies before an atomic swap; 200 cards and 409 rules, each tied to an official source.',
   },
 ];
