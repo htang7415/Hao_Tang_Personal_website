@@ -60,8 +60,9 @@ const App: React.FC = () => {
       <HashRouter>
         <div className="flex flex-col min-h-screen">
           <ScrollManager />
+          <a href="#main" onClick={(e) => { e.preventDefault(); document.getElementById("main")?.focus(); }} className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:text-slate-900 dark:focus:bg-slate-900 dark:focus:text-slate-100">Skip to content</a>
           <Header />
-          <main className="flex-grow w-full">
+          <main id="main" tabIndex={-1} className="flex-grow w-full outline-none">
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/products" element={<Products />} />
