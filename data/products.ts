@@ -6,17 +6,17 @@ export const products: Product[] = [
     name: 'MeshJob',
     subtitle: 'Local-First Job Search Chrome Extension · Pre-Release',
     description:
-      'A Manifest V3 Chrome extension for U.S. technical job search. It reads public employer job boards, filters and scores roles, autofills applications, and tracks them. It never submits for you, works with or without AI, and keeps data in the browser.',
+      'A Manifest V3 Chrome extension for U.S. technical job search. It reads public employer job boards, filters and scores roles, autofills applications for you to review and submit, and tracks them. Application data is stored locally in the browser; when AI features are enabled, selected inputs are sent directly to Anthropic.',
     role: 'Founder & Software Engineer',
     year: 'Dec. 2026 - Present',
     tags: ['Chrome Extension', 'Claude API', 'IndexedDB', 'Zod', 'JavaScript'],
     url: 'https://meshmax.org/meshjob/',
     featured: true,
     highlights: [
-      'Kept Claude inside a user-set budget (defaults $10 a month, $2 a day) by reserving each call\'s worst-case cost in one transaction before sending and settling to actual usage after.',
-      'Gated AI-extracted seniority, experience, and country behind verbatim posting quotes, so model output cannot filter jobs on its own.',
-      'Cut Workday board saves over 8,400 synthetic jobs from 15.9 s to 0.17 s by replacing repeated IndexedDB scans with a transaction-local index.',
-      'Not yet on the Chrome Web Store; no installs, users, or hiring outcomes are measured. 1,499 tests pass at v1.0.4.',
+      'Kept estimated Claude spend within a user-set budget (defaults $10 a month, $2 a day) by reserving each call\'s worst-case cost in one transaction before sending and settling to actual usage after.',
+      'Gated AI-extracted seniority, experience, and country behind verbatim posting quotes, so the model cannot filter jobs on claims the posting does not quote.',
+      'Cut a 100-posting Workday board save over 8,400 synthetic jobs from 15.9 s to 0.17 s (Node, fake IndexedDB, median of 3) by replacing repeated IndexedDB scans with a transaction-local index.',
+      'Pre-release, not yet on the Chrome Web Store. 1,499 tests pass at v1.0.4.',
     ],
   },
   {
@@ -31,7 +31,7 @@ export const products: Product[] = [
     url: 'https://apps.apple.com/us/app/meshforth/id6823819592',
     featured: true,
     highlights: [
-      'Moved 1.1 users to a unified record model with one additive migration that backfilled every save with the same IDs and keeps installed 1.1 clients working.',
+      'Moved saved 1.1 data into a unified record model with one additive migration that backfilled every save with the same IDs and times and keeps installed 1.1 clients working.',
       'Enforced record ownership in PostgreSQL with row-level security that checks owner, live session, and active account, plus constraints that reject structurally invalid records.',
       'Let users capture from other apps without sharing the session: the Share Extension writes to an App Group inbox and only the app imports it.',
       'Made account deletion recoverable with a device receipt and an append-only journal that keeps a deleted account locked even in a restored backup.',

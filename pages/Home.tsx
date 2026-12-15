@@ -25,15 +25,15 @@ const products: Entry[] = [
     title: 'MeshJob',
     meta: 'Pre-release · Dec. 2026 - Present',
     to: '/products#meshjob',
-    summary: 'A Chrome extension that reads public employer job boards, scores roles, autofills applications, and never submits for you.',
-    result: 'Capped Claude spend at user-set limits and cut Workday board saves from 15.9 s to 0.17 s on 8,400 synthetic jobs.',
+    summary: 'A Chrome extension that reads public employer job boards, scores roles, autofills applications, and tracks them. Data stays in the browser; AI calls to Anthropic are opt-in.',
+    result: 'Kept estimated Claude spend within user-set limits and cut a 100-posting Workday board save over 8,400 synthetic jobs from 15.9 s to 0.17 s.',
   },
   {
     title: 'MeshForth 1.2',
     meta: 'App Store · Dec. 2026',
     to: '/products#meshforth',
     summary: 'A native SwiftUI app for saving what you want to do and keeping a private record of what you did.',
-    result: 'Migrated 1.1 users to a unified record model in one additive migration, with ownership enforced by PostgreSQL row-level security.',
+    result: 'Moved saved 1.1 data into a unified record model with one additive migration that keeps installed 1.1 clients working; ownership is enforced by PostgreSQL row-level security.',
   },
   {
     title: 'MeshBill',
