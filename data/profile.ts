@@ -15,7 +15,7 @@ export const profile: Profile = {
   },
   about: {
     paragraphs: [
-      "I am a software and AI engineer with an M.S. in Computer Sciences from UW–Madison (August 2026). My work spans native iOS apps, Industry Intelligence, open-source inference routing, and research on LLM serving and generative models."
+      "I am a software and AI engineer with an M.S. in Computer Sciences from UW–Madison (August 2026). My work spans native iOS apps, a local-first Chrome extension with bounded AI, open-source inference routing, and research on LLM serving and generative models."
     ]
   }
 };

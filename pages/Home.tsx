@@ -13,21 +13,21 @@ type Project = {
 const layers: { title: string; description: string; projects: Project[] }[] = [
   {
     title: 'Product engineering',
-    description: 'Native iOS discovery and evidence workflows for Industry Intelligence.',
+    description: 'A native iOS app and a local-first Chrome extension with bounded AI.',
     projects: [
       {
-        title: 'MeshStake',
-        meta: 'In development · May 2026 - Present',
-        href: '#/products#meshstake',
-        summary: 'Industry Intelligence focused initially on AI Infrastructure, with reviewed filings and source-rights controls.',
-        result: 'Filing Search passed Staging acceptance; Production Intelligence remains disabled.',
+        title: 'MeshJob',
+        meta: 'Pre-release · Dec. 2026 - Present',
+        href: '#/products#meshjob',
+        summary: 'A Chrome extension that reads public employer job boards, scores roles, autofills applications, and never submits for you.',
+        result: 'Capped Claude spend at user-set limits and cut Workday board saves from 15.9 s to 0.17 s on 8,400 synthetic jobs.',
       },
       {
         title: 'MeshForth',
-        meta: 'App Store · iOS 1.1',
+        meta: 'App Store · iOS 1.2 · Dec. 2026',
         href: '#/products#meshforth',
-        summary: 'Native SwiftUI discovery with reviewed activities, Apple Maps places, and private saved discoveries.',
-        result: 'Published iOS 1.1 with Explore and Saved; future Capture and Reflect features remain planned.',
+        summary: 'A native SwiftUI app for saving what you want to do and keeping a private record of what you did.',
+        result: 'Shipped 1.2 with ten record types and a Share Extension, with ownership enforced by PostgreSQL row-level security.',
       },
     ],
   },
